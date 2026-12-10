@@ -527,7 +527,7 @@ Now I have a root shell.
 
 ---
 
-## 4. 🔵 Detection & Defence
+## 4. 🔵 Detection & Defense
 
 
 | Attack step | Artifact / log left behind | What an analyst would see | Detection (rule / idea) |
